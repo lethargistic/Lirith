@@ -1,4 +1,4 @@
 # Lirith
-This is gonna be an app, just wait for it.
+This is gonna be an evil note-taking app, just wait for it.
 
-Currently the Lirith is closed-source, it was open-source until a certain point though, here's the archived [repo](https://github.com/maksiksq/Lirith-archive).
+Lirith is going to be closed-source, but this repo will have releases and more.
